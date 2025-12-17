@@ -1,5 +1,4 @@
-#
-include <stdio.h>
+#include <stdio.h>
 #include <math.h> // for pow() function
 int main() {
 float principal, rate, time, simpleInterest, compoundInterest, amount;
